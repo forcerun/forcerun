@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+	Sprite Animation
+   Author: Nathan Johnson
+   Date: 12/2/2026
+   Filename: index.html
+   -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sprite Animations</title>
+<style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-image: url('background1.jpg');
+      background-size: cover;
+      background-position: center;
+      min-height: 100vh;
+    }
+
+
+    .animation-areas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    .animation-area {
+      flex: 1 1 250px;
+      min-width: 0;
+      min-height: 200px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 0.5rem;
+    }
+	
+	.animation-area h2 {
+	margin-top: 1rem;   
+	text-align: center;
+}
+
+    .count-sprite {
+      width: 80px;
+      height: 80px;
+      background: url('count.png') 0 0 no-repeat;
+      animation: playCount 5s steps(5) infinite;
+    }
+
+    .coin-sprite {
+      width: 44px;
+      height: 40px;
+      background: url('coin.png') 0 0 no-repeat;
+      animation: playCoin 1s steps(10) infinite;
+    }
+
+    @keyframes playCount {
+      from {
+        background-position: 0 0;
+      }
+      to {
+        background-position: -400px 0;
+      }
+    }
+
+    @keyframes playCoin {
+      from {
+        background-position: 0 0;
+      }
+      to {
+        background-position: -440px 0;
+      }
+    }
+	</style>
+</head>
+<body>
+  <main class="animation-areas">
+    <section class="animation-area">
+      <h2>Count Animation</h2>
+      <div class="count-sprite" aria-label="Animated countdown"></div>
+    </section>
+
+    <section class="animation-area">
+      <h2>Coin Animation</h2>
+      <div class="coin-sprite" aria-label="Animated spinning coin"></div>
+    </section>
+  </main>
+</body>
+</html>
