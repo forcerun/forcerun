@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+	Secret Vault
+   Author: Nathan Johnson
+   Date: 12/2/2026
+   Filename: index.html
+   -->
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Security Gate | Space Defense Observatory</title>
+   <link href="styles.css" rel="stylesheet" />
+   <script src="gate.js" defer></script>
+</head>
+<body class="gate-body">
+
+   <main class="gate-container">
+      <div class="gate-card">
+         <div class="badge">RESTRICTED ACCESS</div>
+         <h1>Space Defense Observatory</h1>
+         <p class="subtitle">Enter the clearance code to access the live telemetry and animation vault.</p>
+         <p class="hint">
+		<button type="button" id="hintBtn" class="hint-link">Need a hint?</button>
+		<span id="hintText" hidden>Try <strong>FA26CSA3572071</strong></span>
+		</p>
+
+         <form id="loginForm">
+            <label for="passwordInput">Security Passcode</label>
+            <div class="password-wrapper">
+               <input type="password" id="passwordInput" placeholder="Enter passcode..." required />
+               <button type="button" id="togglePassword" aria-label="Show password">Show</button>
+            </div>
+            
+            <p id="errorMessage" class="error-text" aria-live="polite"></p>
+            
+            <button type="submit" class="submit-btn">Unlock vault</button>
+         </form>
+      </div>
+   </main>
+
+</body>
+</html>

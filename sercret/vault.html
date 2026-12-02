@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+	Secret Vault
+   Author: Nathan Johnson
+   Date: 12/2/2026
+   Filename: Vault.html
+   -->
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Animation Showcase | Space Defense Observatory</title>
+   <link href="styles.css" rel="stylesheet" />
+   <script src="showcase.js" defer></script>
+</head>
+<body class="showcase-body">
+
+   <header class="site-header">
+      <h1>Space Defense Observatory Vault</h1>
+      <nav>
+         <a href="index.html" class="lock-btn">Lock & Exit</a>
+      </nav>
+   </header>
+
+   <main class="showcase-grid">
+
+      <!-- ANIMATION 1: Continuous CSS Keyframe Orbit -->
+      <section class="card">
+         <h2>1. Orbital Mechanics</h2>
+         <p>Continuous multi-layered orbital rotation, see the status of the current orbit.</p>
+         <div class="orbit-stage">
+            <div class="sun"></div>
+            <div class="orbit-ring">
+               <div class="planet"></div>
+            </div>
+         </div>
+      </section>
+
+      <!-- ANIMATION 2: 3D Perspective Card Flip -->
+      <section class="card">
+         <h2>2. Telemetry Scan</h2>
+         <p>Hover or tap the module below to inspect deep-space probe data.</p>
+         <div class="flip-scene">
+            <div class="flip-card">
+               <div class="flip-face flip-front">
+                  <h3>VOYAGER-X</h3>
+                  <p>Hover to Scan</p>
+               </div>
+               <div class="flip-face flip-back">
+                  <h3>Telemetry Data</h3>
+                  <p><strong>Distance:</strong> 14.8B Miles</p>
+                  <p><strong>Speed:</strong> 38,000 mph</p>
+                  <p><strong>Status:</strong> Active</p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- ANIMATION 3: JavaScript Interactive Launch & Sprite Boost -->
+      <section class="card">
+         <h2>3. Thruster Ignition</h2>
+         <p>Next platform ready to launch agent, at your command.</p>
+         <div class="launch-stage" id="launchStage">
+            <div id="altitudeDisplay">Altitude: 0 km</div>
+            <div id="rocket" class="rocket">
+               <div class="rocket-body">🚀</div>
+               <div id="flame" class="flame"></div>
+            </div>
+         </div>
+         <div class="controls">
+            <button id="launchBtn" class="action-btn">Launch Rocket</button>
+            <button id="resetBtn" class="secondary-btn">Reset</button>
+         </div>
+      </section>
+
+   </main>
+
+   <footer class="site-footer">
+      <p>CSW 38: Web Animation • M12 Final Showcase</p>
+   </footer>
+
+</body>
+</html>
