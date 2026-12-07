@@ -1,0 +1,65 @@
+html {
+  background: url("Bckgrnd.jpg") center / cover no-repeat fixed;
+  font-size: 16px;
+}
+
+.s2-page {
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+  /* Responsive sizing */
+  font-size: clamp(1.75rem, 2.2vw, 2.5rem);
+  font-weight: bold;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+a {
+  color: inherit;
+}
+
+nav,
+nav a {
+  color: #73BEEB;
+}
+
+header,
+nav,
+article,
+footer {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 60rem;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+/* Digital Clock in Upper Right */
+#digital-clock {
+  position: fixed;
+  top: 1rem;
+  right: 1.5rem;
+  padding: 0.35rem 0.75rem;
+  background-color: rgba(0, 0, 0, 0.55);
+  border: 2px solid #73BEEB;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1.75rem;
+  font-variant-numeric: tabular-nums;
+  z-index: 1000;
+}
+
+/* Bouncing Green Ball (2rem diameter) */
+#bouncing-ball {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 2rem;
+  height: 2rem;
+  background-color: #2ecc71;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(46, 204, 113, 0.75);
+  pointer-events: none;
+  z-index: 999;
+}
